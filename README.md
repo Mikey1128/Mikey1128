@@ -1,4 +1,4 @@
-## Hi there 👋
+## 你好，我是 Mikey
 
 <!--
 **Mikey1128/Mikey1128** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+- 正在学 GitHub，跟着 AI 基础系列一节一节练
+- 这是教学用的演示号
+- 欢迎来看我的仓库
